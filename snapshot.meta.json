@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T15:57:38.966Z",
+  "files": {
+    "works.json.gz": {
+      "file": "works.json.gz",
+      "version": "20261203T114019Z",
+      "generatedAt": "2026-12-03T11:40:19.365Z",
+      "contentHash": "ed9ea2ce7cc17a64241d911b287798935f0b4d46a98f36587aa7c173476446bb",
+      "sha256": "10d368b4be59ca96509a0314e7003c4bce547d498b139a71e33327a33aa2303b",
+      "sizeBytes": 73419,
+      "rawBytes": 229511
+    },
+    "calendar.json.gz": {
+      "file": "calendar.json.gz",
+      "version": "20261203T155738Z",
+      "generatedAt": "2026-12-03T15:57:38.966Z",
+      "contentHash": "271410f28a7821557b03ef2d43fc5d14085566f626cb8e4a58109f2832d385f8",
+      "sha256": "0162bd4965c94f812fbfba703468e1038bc2b9760215c327d7731436f6205a02",
+      "sizeBytes": 13259,
+      "rawBytes": 66521
+    }
+  }
+}
