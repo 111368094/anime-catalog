@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "20261204T160523Z",
-  "generatedAt": "2026-12-04T16:05:23.029Z",
-  "contentHash": "116a0158a01c991675451b90212f785212393bbeb517035a84fc0950dae585db",
-  "sha256": "cc7f0bb9adeeb4ca2a0e86db6071449bd569f08d10eb253c411935c5ae3e178d",
-  "sizeBytes": 1289141,
-  "rawBytes": 5957465,
+  "version": "20261205T012106Z",
+  "generatedAt": "2026-12-05T01:21:06.569Z",
+  "contentHash": "96e0de24a77a4d02a669e57e1b019fdca4bc4799e66d4514991f8ee08102a20f",
+  "sha256": "21130112a5bfec0c38406f0cdfc75d0e44383051bfcf0e95e2e259601801bb17",
+  "sizeBytes": 1289137,
+  "rawBytes": 5957466,
   "seriesCount": 1236,
   "episodeCount": 37334,
   "sources": [
