@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:30:52.155Z",
+  "generatedAt": "2026-12-05T06:13:00.212Z",
   "files": {
     "works.json.gz": {
       "file": "works.json.gz",
-      "version": "20261205T033052Z",
-      "generatedAt": "2026-12-05T03:30:52.155Z",
-      "contentHash": "a26ad0fc908e5516a86216fc80eac35fc757ca4d2e630127286b29772d3105e0",
-      "sha256": "e16ab5b1e6d82e2ed5da7e170dddfd3ab58293a74ae24badf27c7d5b4f84ba7c",
-      "sizeBytes": 73442,
-      "rawBytes": 229566
+      "version": "20261205T061300Z",
+      "generatedAt": "2026-12-05T06:13:00.212Z",
+      "contentHash": "002b45cc2b0cbee3219b011eadea71fe93759a695df5f0aa8eafecbd17380410",
+      "sha256": "1a1a5325a7dce212031f3e7d58e84b0cfeb03ee611b56ddb6d9b14362dac2629",
+      "sizeBytes": 76965,
+      "rawBytes": 243144
     },
     "calendar.json.gz": {
       "file": "calendar.json.gz",
