@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": "20261205T012106Z",
-  "generatedAt": "2026-12-05T01:21:06.569Z",
-  "contentHash": "96e0de24a77a4d02a669e57e1b019fdca4bc4799e66d4514991f8ee08102a20f",
-  "sha256": "21130112a5bfec0c38406f0cdfc75d0e44383051bfcf0e95e2e259601801bb17",
-  "sizeBytes": 1289137,
-  "rawBytes": 5957466,
+  "version": "20261205T021011Z",
+  "generatedAt": "2026-12-05T02:10:11.568Z",
+  "contentHash": "414c95305e34ace7bf978e0ce758e9d7c8577ed9ac0c2d34b93f4d9332bf5ca6",
+  "sha256": "02af76a7b6ac7a221cda127e4cf5069c7cf06f9b03660bccc12508c88cca92dd",
+  "sizeBytes": 1286655,
+  "rawBytes": 5947477,
   "seriesCount": 1236,
-  "episodeCount": 37334,
+  "episodeCount": 37277,
   "sources": [
     {
       "id": "muse-tw",
